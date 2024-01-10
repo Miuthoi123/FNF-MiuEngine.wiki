@@ -7,17 +7,17 @@ Those are the versions of my downloaded libraries, if you're struggling to get i
 Next, now you need to install on Command Prompt\Windows PowerShell this stuff:
 
 `haxelib install lime`
-`haxelib install openfl`
-`haxelib install flixel`
-`haxelib install flixel-addons`
-`haxelib install flixel-ui`
-`haxelib install flixel-tools`
-`haxelib install SScript`
-`haxelib install hxCodec`
-`haxelib install tjson`
-`haxelib git flxanimate https://github.com/ShadowMario/flxanimate dev`
-`haxelib git linc_luajit https://github.com/superpowers04/linc_luajit`
-`haxelib git hxdiscord_rpc https://github.com/MAJigsaw77/hxdiscord_rpc`
+\n`haxelib install openfl`
+\n`haxelib install flixel`
+\n`haxelib install flixel-addons`
+\n`haxelib install flixel-ui`
+\n`haxelib install flixel-tools`
+\n`haxelib install SScript`
+\n`haxelib install hxCodec`
+\n`haxelib install tjson`
+\n`haxelib git flxanimate https://github.com/ShadowMario/flxanimate dev`
+\n`haxelib git linc_luajit https://github.com/superpowers04/linc_luajit`
+\n`haxelib git hxdiscord_rpc https://github.com/MAJigsaw77/hxdiscord_rpc`
 
 ### After when you install everything, you need to install [Visual Studio 2019 Community (It's not recommended because have VS 2022, but it is required (this link is go to download directly))](https://download.visualstudio.microsoft.com/download/pr/3105fcfe-e771-41d6-9a1c-fc971e7d03a7/8eb13958dc429a6e6f7e0d6704d43a55f18d02a253608351b6bf6723ffdaf24e/vs_Community.exe) and you need to install MSVC because it's requred for hxcpp. Haxe is using C++ for compiling
 
